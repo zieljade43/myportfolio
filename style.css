@@ -641,3 +641,20 @@ footer a {
         font-size: 36px;
     }
 }
+.project-details .btn {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 18px;
+    background: #fff1bb;
+    color: #69583d;
+    text-decoration: none;
+    border-radius: 25px;
+    font-size: 13px;
+    transition: 0.3s;
+}
+
+.project-details .btn:hover {
+    background: #dfbd65;
+    color: white;
+    transform: translateY(-3px);
+}
